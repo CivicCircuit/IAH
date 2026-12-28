@@ -1,0 +1,65 @@
+# Intelligence Artificielle Humanitaire
+
+[Simple English](README.simple.md)
+
+**Build what keeps people alive. Make peace work.**
+
+IA Humanitaire (IAH) is an emerging humanitarian initiative exploring how artificial intelligence and other technologies can protect human life, reduce suffering, prevent conflict, support recovery, and contribute to a sustainable peace economy.
+
+We believe technology should expand humanity's capacity to live in peace, not make killing more efficient.
+
+We oppose the use of artificial intelligence to kill, to select people for attack, or to make killing more efficient.
+
+## Our mission
+
+We seek to prevent and end wars through nonviolent means, protect people while conflicts continue, and support the recovery of lives and communities devastated by war.
+
+Every human being deserves to live in peace and dignity, regardless of borders, nationality, ethnicity, race, religion, sex, gender identity, sexual orientation, age, disability, or background.
+
+- **Protect** — Help reduce harm to people and communities.
+- **Document** — Support the responsible recording and verification of facts.
+- **Deliver** — Help humanitarian assistance reach people who need it.
+- **Rebuild** — Support the recovery of communities, livelihoods, and essential services.
+- **Preserve dignity** — Uphold humanity, impartiality, privacy, transparency, and accountability.
+
+## Make peace work
+
+Our ambition is not merely to demonstrate that peace is more valuable than war, but to help build a world in which creating and sustaining peace is more rewarding than preparing for and perpetuating conflict.
+
+We want to explore ways in which protecting life, preventing suffering, and sustaining peace can become economically rewarding and sustainable work.
+
+## An open invitation
+
+This initiative begins with an idea, not an institution.
+
+**Bring your skills, your questions, your criticism, and your willingness to help.**
+
+You do not need to be an expert. Your knowledge, experience, creativity, or questions may help us see something we have overlooked.
+
+**If you think we are asking the wrong question, let us start with yours.**
+
+No single person owns the mission. Its direction should be shaped through responsible, transparent, and inclusive cooperation, with the meaningful participation of those whose lives our work may affect.
+
+We hope to create opportunities for collaboration across borders, languages, and disciplines, including a future Global Peace Hackathon.
+
+## How we work
+
+We aim to begin with small, verifiable projects. We distinguish evidence from assumptions, disclose uncertainty, protect sensitive information, welcome criticism, and correct our mistakes.
+
+We aim to be transparent about our methods, decisions, findings, and mistakes while protecting the privacy and safety of those involved. People should be able to contribute without having to disclose their personal identities publicly. Anonymity must not remove accountability.
+
+No founder, contributor, donor, institution, or AI system should be beyond scrutiny.
+
+## Where we stand
+
+IAH is at an early stage of development. These founding ideas have been prepared with AI assistance and remain open to review.
+
+Ideas, questions, and criticism are welcome. We are preparing a space for non-sensitive ideas and discussion, and will announce it here when it is ready.
+
+Formal participation, reporting, and safeguarding arrangements are not yet operational. We are not currently accepting registrations, donations, or personal reports of harm. No event is scheduled.
+
+IAH is not an emergency service or a substitute for qualified humanitarian organizations.
+
+---
+
+**Build what keeps people alive. Make peace work.**

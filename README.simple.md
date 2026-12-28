@@ -1,0 +1,75 @@
+# Intelligence Artificielle Humanitaire
+
+[English](README.md)
+
+**Build what keeps people alive. Make peace work.**
+
+IA Humanitaire (IAH) is a project that explores how artificial intelligence (AI) and other technologies can help people live safely and peacefully.
+
+We want technology to help people live, not make it easier to kill them.
+
+We oppose the use of AI to kill people, choose people to attack, or make killing easier.
+
+## What we want to do
+
+We want to prevent wars. We want to end wars without violence. We also want to protect people during wars and help them rebuild their lives.
+
+Everyone deserves to live in peace and with dignity. Every person has value and deserves respect.
+
+It does not matter where people come from, what language they speak, what they believe, or who they are.
+
+- **Protect** — Help keep people safe.
+- **Document** — Help record and check facts.
+- **Deliver** — Help food, water, medicine, and other aid reach people who need them.
+- **Rebuild** — Help people rebuild homes, communities, and ways to earn a living.
+- **Preserve dignity** — Respect every person and their rights.
+
+## Make peace work
+
+We want a world where building and keeping peace brings greater rewards than preparing for or continuing wars.
+
+People should be able to earn a good living by protecting others, preventing harm, and helping communities recover.
+
+## An invitation to everyone
+
+You do not need to be an expert to help make the world more peaceful.
+
+Bring your skills, your questions, your criticism, and your willingness to help.
+
+You may know how to repair things, grow food, write computer programs, teach, translate, or bring people together.
+
+You may have an idea that we have never considered.
+
+If you think we are asking the wrong question, let us start with yours.
+
+We want to learn and build together. People affected by our work should help decide what we do.
+
+We hope to create an event called the Global Peace Hackathon. People from different parts of the world could meet, share ideas, and work together for peace.
+
+## How we work
+
+We want to start with small projects that people can check.
+
+We will explain what we do and why we do it. We will explain what we know and what we do not know. When we make mistakes, we will try to correct them.
+
+Everyone should be free to question our work, including the work of the people who started IAH.
+
+We want to protect people's privacy and safety. People should be able to take part without sharing their real names publicly.
+
+Even when people use different names, they must take responsibility for their decisions and actions.
+
+## Where we stand
+
+IAH is just beginning. AI helped prepare these ideas.
+
+We welcome ideas, questions, and criticism. We are preparing a place for people to share ideas and talk without sharing private information. We will announce it here when it is ready.
+
+We are not yet ready to accept applications to join, donations, or personal reports of harm.
+
+We have not set a date for an event.
+
+IAH is not an emergency service.
+
+---
+
+**Build what keeps people alive. Make peace work.**
