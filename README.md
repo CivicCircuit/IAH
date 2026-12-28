@@ -2,6 +2,8 @@
 
 [Simple English](README.simple.md)
 
+[Vision](VISION.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [AI Use Policy](AI_USE_POLICY.md)
+
 **Build what keeps people alive. Make peace work.**
 
 IA Humanitaire (IAH) is an emerging humanitarian initiative exploring how artificial intelligence and other technologies can protect human life, reduce suffering, prevent conflict, support recovery, and contribute to a sustainable peace economy.
