@@ -2,7 +2,7 @@
 
 [Simple English](README.simple.md)
 
-[Vision](VISION.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [AI Use Policy](AI_USE_POLICY.md)
+[Vision](VISION.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [AI Use Policy](AI_USE_POLICY.md) · [Governance](GOVERNANCE.md)
 
 **Build what keeps people alive. Make peace work.**
 
