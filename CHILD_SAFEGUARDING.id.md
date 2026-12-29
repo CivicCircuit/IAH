@@ -10,7 +10,7 @@
 
 **Intelligence Artificielle Humanitaire (IA Humanitaire)**  
 **Versi:** 0.1  
-**Status:** Draf awal, pengaturan perlindungan anak dan pelaporan belum berjalan
+**Status:** Draf telah disetujui untuk ditinjau oleh komunitas. Tinjauan oleh tenaga profesional di bidang perlindungan anak masih diperlukan. Pengaturan perlindungan anak dan pelaporan belum berjalan. GitHub Discussions belum dibuka.
 
 ## 1. Tujuan
 
@@ -50,6 +50,10 @@ IA Humanitaire menyadari bahwa melindungi anak mencakup lebih dari sekadar mence
 Informasi tentang kemungkinan atau kenyataan bahwa seorang anak pernah dijadikan sasaran untuk tujuan seksual atau mengalami perlakuan sewenang-wenang harus ditangani dengan penuh kepekaan. Jangan berspekulasi tentang pengalaman anak, mengungkapkan informasi pribadi tanpa perlu, atau membuat pernyataan publik yang dapat mengungkap identitas atau semakin membahayakan anak atau penyintas.
 
 ## 5. Pencegahan dan partisipasi yang aman
+
+Anak-anak dan kaum muda menyumbangkan pengetahuan, keterampilan, dan gagasan untuk membangun perdamaian. Mereka boleh membaca materi publik di mana pun akses diizinkan. Kami menyambut kontribusi yang sesuai dengan usia mereka dalam diskusi publik tentang topik umum jika mereka memenuhi persyaratan usia yang ditetapkan platform dan langkah perlindungan yang diperlukan sudah diterapkan. Kontribusi yang aman tidak boleh dihapus semata-mata karena usia orang yang menyampaikannya.
+
+Kontribusi yang disampaikan secara terbuka tidak memberikan izin untuk melakukan kontak langsung. Semua persyaratan untuk kegiatan yang melibatkan anak berlaku untuk kontak daring dengan anak, bahkan dalam diskusi publik, serta untuk kegiatan yang diselenggarakan seperti pendampingan dan pertukaran pemuda. Jika langkah perlindungan yang diperlukan tidak tersedia atau masih ada ketidakpastian mengenai langkah tersebut, batasi atau hentikan sementara interaksi yang terdampak. Orang dewasa harus menjaga batas-batas yang patut. Anak tidak pernah bertanggung jawab untuk mencegah dirinya dieksploitasi.
 
 Dalam tahap perencanaan setiap kegiatan yang melibatkan anak, termasuk kontak daring dengan anak atau pekerjaan yang melibatkan informasi pribadi mereka, penyelenggara harus menilai risiko dan menetapkan langkah perlindungan yang sesuai. Sebelum kegiatan dimulai, risiko harus sudah dinilai, langkah perlindungan dan pengawasan yang sesuai harus sudah diterapkan, semua persetujuan yang diperlukan dan kesediaan anak itu sendiri untuk ikut serta jika diperlukan harus sudah diperoleh, penanggung jawab perlindungan anak harus sudah ditetapkan, dan jalur pelaporan yang aman harus tersedia. Jika pengaturan ini tidak dapat disediakan, kegiatan tidak boleh dimulai atau dilanjutkan.
 

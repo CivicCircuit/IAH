@@ -10,7 +10,7 @@
 
 **Intelligence Artificielle Humanitaire (IA Humanitaire)**  
 **Bersiyon:** 0.1  
-**Kalagayan:** Paunang burador. Hindi pa gumagana ang mga kaayusan sa pagprotekta laban sa pinsala at pag-uulat
+**Kalagayan:** Inaprubahan ang burador para sa pagsusuri ng komunidad. Kailangan pa rin itong suriin ng mga propesyonal sa larangan ng pagprotekta sa mga bata. Hindi pa gumagana ang mga kaayusan sa pagprotekta laban sa pinsala at pag-uulat. Hindi pa bukas ang GitHub Discussions.
 
 ## 1. Layunin
 
@@ -50,6 +50,10 @@ Kinikilala ng IA Humanitaire na higit pa sa pag-iwas sa pisikal na pagdikit o pa
 Kailangang pangasiwaan nang may pag-iingat at pag-unawa ang impormasyon tungkol sa pagpuntirya sa isang bata para sa layuning seksuwal o sa anumang pang-aabuso sa bata, posibleng nangyari man ito o aktuwal na nangyari. Huwag manghula tungkol sa mga karanasan ng bata, magbunyag ng pribadong impormasyon nang hindi kailangan, o gumawa ng mga pampublikong pahayag na maaaring maglantad ng pagkakakilanlan ng isang bata o nakaligtas o magdulot sa kaniya ng karagdagang pinsala.
 
 ## 5. Pag-iwas at ligtas na pakikilahok
+
+Nag-aambag ang mga bata at kabataan ng kaalaman, kasanayan, at mga ideya sa pagbuo ng kapayapaan. Maaari silang magbasa ng mga materyal na pampubliko saanman pinahihintulutan ang pag-access sa mga ito. Malugod naming tinatanggap ang mga ambag na angkop sa kanilang edad sa mga pangkalahatang talakayang pampubliko kung natutugunan nila ang mga tuntunin ng plataporma tungkol sa edad at naipatupad na ang mga kinakailangang hakbang na pananggalang. Huwag alisin ang isang ligtas na ambag dahil lamang sa edad ng nag-ambag.
+
+Ang isang pampublikong ambag ay hindi nagbibigay ng pahintulot na direktang makipag-ugnayan. Ang lahat ng tuntunin para sa mga gawaing may kinalaman sa mga bata ay kailangang sundin sa online na pakikipag-ugnayan sa isang bata, kahit sa isang pampublikong talakayan, at sa mga organisadong gawain tulad ng paggabay ng isang tagapayo at mga programang palitan para sa kabataan. Kung kulang o hindi tiyak ang mga kinakailangang hakbang na pananggalang, limitahan o pansamantalang ihinto ang apektadong pakikipag-ugnayan. Kailangang panatilihin ng mga nasa hustong gulang ang angkop na mga hangganan. Kailanman ay hindi pananagutan ng mga bata na pigilan ang pagsasamantala sa kanila.
 
 Sa pagpaplano pa lamang ng anumang gawaing may kinalaman sa mga bata, kabilang ang online na pakikipag-ugnayan sa kanila o gawaing may kinalaman sa kanilang personal na impormasyon, kailangang tasahin ng mga tagapag-organisa ang mga panganib at magtakda ng mga angkop na hakbang na pananggalang. Bago simulan ang gawain, kailangang natasa na ang mga panganib, naipatupad na ang angkop na mga hakbang na pananggalang at pangangasiwa, nakuha na ang anumang kinakailangang pahintulot at kusang pagsang-ayon ng bata mismo, naitalaga na ang mananagot sa pagprotekta laban sa pinsala, at may ligtas nang paraan ng pag-uulat. Kung hindi maibibigay ang mga kaayusang ito, hindi maaaring simulan o ipagpatuloy ang gawain.
 

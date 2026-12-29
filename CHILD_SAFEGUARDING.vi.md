@@ -10,7 +10,7 @@
 
 **Intelligence Artificielle Humanitaire (IA Humanitaire)**  
 **Phiên bản:** 0.1  
-**Tình trạng:** Dự thảo ban đầu. Các cơ chế bảo vệ trẻ em và báo cáo vẫn chưa đi vào hoạt động.
+**Tình trạng:** Dự thảo đã được phê duyệt để đưa ra cho cộng đồng xem xét, góp ý. Vẫn cần có chuyên gia về bảo vệ trẻ em thẩm định. Các cơ chế bảo vệ trẻ em và báo cáo vẫn chưa đi vào hoạt động. GitHub Discussions vẫn chưa mở.
 
 ## 1. Mục đích
 
@@ -50,6 +50,10 @@ IA Humanitaire nhận thức rằng bảo vệ trẻ em không chỉ là ngăn n
 Phải xử lý một cách tế nhị thông tin về việc trẻ có thể đã hoặc thực sự đã bị nhắm đến vì mục đích tình dục hay bị xâm hại. Không suy đoán về những gì trẻ đã trải qua, không tiết lộ thông tin riêng tư khi không cần thiết và không phát biểu công khai những điều có thể làm lộ danh tính hoặc gây thêm tổn hại cho trẻ hay người từng bị xâm hại.
 
 ## 5. Phòng ngừa và tham gia an toàn
+
+Trẻ em và thanh thiếu niên đóng góp kiến thức, kỹ năng và ý tưởng vào công cuộc xây dựng hòa bình. Các em có thể đọc tài liệu công khai ở bất cứ nơi nào được phép truy cập. Chúng tôi hoan nghênh những đóng góp phù hợp với lứa tuổi của các em trong các cuộc thảo luận công khai về những chủ đề chung khi các em đáp ứng yêu cầu về độ tuổi của nền tảng và các biện pháp bảo vệ cần thiết đã được áp dụng. Không được xóa nội dung đóng góp an toàn chỉ vì độ tuổi của người đóng góp.
+
+Việc đóng góp công khai không đồng nghĩa với việc cho phép liên lạc trực tiếp. Mọi yêu cầu đối với các hoạt động liên quan đến trẻ em đều áp dụng cho cả việc liên lạc trực tuyến với trẻ, kể cả trong một cuộc thảo luận công khai, và các hoạt động có tổ chức như cố vấn và giao lưu thanh thiếu niên. Nếu thiếu các biện pháp bảo vệ cần thiết hoặc vẫn còn điều chưa chắc chắn về các biện pháp đó, phải hạn chế hoặc tạm dừng hoạt động tương tác bị ảnh hưởng. Người lớn phải duy trì ranh giới phù hợp. Trẻ em không bao giờ phải chịu trách nhiệm về việc tự bảo vệ mình khỏi bị bóc lột.
 
 Ngay từ giai đoạn lập kế hoạch cho bất kỳ hoạt động nào liên quan đến trẻ em, kể cả liên lạc trực tuyến với trẻ hoặc làm việc với thông tin cá nhân của trẻ, những người tổ chức phải đánh giá rủi ro và thiết lập các biện pháp bảo vệ phù hợp. Trước khi bắt đầu hoạt động, phải hoàn tất đánh giá rủi ro, có sẵn các biện pháp bảo vệ và sự giám sát phù hợp, chỉ định người chịu trách nhiệm bảo vệ trẻ em và có sẵn kênh báo cáo an toàn. Trước khi bắt đầu, cũng phải có đầy đủ sự đồng ý của người có quyền cho phép và sự đồng thuận tự nguyện của chính trẻ theo các yêu cầu áp dụng. Nếu không thể đáp ứng những điều kiện này thì không được bắt đầu hoặc tiếp tục hoạt động.
 

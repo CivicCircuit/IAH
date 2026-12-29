@@ -8,7 +8,7 @@
 
 [Payak na Ingles](README.simple.md)
 
-[Bisyon](VISION.fil.md) · [Kodigo ng Asal](CODE_OF_CONDUCT.fil.md) · [Patakaran sa paggamit ng AI](AI_USE_POLICY.fil.md) · [Pamamahala](GOVERNANCE.fil.md) · [Pag-aambag](CONTRIBUTING.fil.md) · [Pagprotekta sa mga bata](CHILD_SAFEGUARDING.fil.md) · [Seguridad](SECURITY.fil.md)
+[Bisyon](VISION.fil.md) · [Kodigo ng Asal](CODE_OF_CONDUCT.fil.md) · [Patakaran sa paggamit ng AI](AI_USE_POLICY.fil.md) · [Pamamahala](GOVERNANCE.fil.md) · [Pag-aambag](CONTRIBUTING.fil.md) · [Pagprotekta sa mga bata](CHILD_SAFEGUARDING.fil.md) · [Seguridad](SECURITY.fil.md) · [Mga patnubay sa talakayan ng komunidad](COMMUNITY_DISCUSSIONS.md) · [Paunawa tungkol sa kaligtasan](IAH-WELCOME-AND-SAFETY.md)
 
 **Lumikha tayo ng mga bagay na nagpapanatiling buhay sa mga tao. Gawin nating mabisa ang kapayapaan.**
 
@@ -61,6 +61,8 @@ Walang tagapagtatag, nag-aambag, nagkakaloob ng donasyon, institusyon, o sistema
 ## Ang aming kasalukuyang kalagayan
 
 Nasa unang yugto pa ng pag-unlad ang IAH. Inihanda ang mga saligang ideyang ito sa tulong ng AI at nananatiling bukas sa pagsusuri.
+
+**Hindi pa bukas ang GitHub Discussions.** Inaprubahan ng IAH ang burador ng mga patnubay sa talakayan ng komunidad at ang burador ng paunawa tungkol sa kaligtasan para sa pagsusuri ng komunidad.
 
 Malugod naming tinatanggap ang mga ideya, tanong, at puna. Naghahanda kami ng isang lugar para sa mga ideya at talakayang walang sensitibong impormasyon. Iaanunsiyo namin dito kapag handa na ito.
 

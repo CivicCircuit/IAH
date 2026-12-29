@@ -8,7 +8,7 @@
 
 [Bahasa Inggris sederhana](README.simple.md)
 
-[Visi](VISION.id.md) · [Kode Etik](CODE_OF_CONDUCT.id.md) · [Kebijakan Penggunaan AI](AI_USE_POLICY.id.md) · [Tata Kelola](GOVERNANCE.id.md) · [Cara Berkontribusi](CONTRIBUTING.id.md) · [Perlindungan Anak](CHILD_SAFEGUARDING.id.md) · [Keamanan](SECURITY.id.md)
+[Visi](VISION.id.md) · [Kode Etik](CODE_OF_CONDUCT.id.md) · [Kebijakan Penggunaan AI](AI_USE_POLICY.id.md) · [Tata Kelola](GOVERNANCE.id.md) · [Cara Berkontribusi](CONTRIBUTING.id.md) · [Perlindungan Anak](CHILD_SAFEGUARDING.id.md) · [Keamanan](SECURITY.id.md) · [Pedoman Diskusi Komunitas](COMMUNITY_DISCUSSIONS.md) · [Pemberitahuan keselamatan](IAH-WELCOME-AND-SAFETY.md)
 
 **Bangunlah apa yang membuat orang tetap hidup. Wujudkan perdamaian yang membawa hasil.**
 
@@ -61,6 +61,8 @@ Tidak seharusnya ada pendiri, kontributor, penyumbang, lembaga, atau sistem AI y
 ## Keadaan kami saat ini
 
 IAH masih dalam tahap awal pengembangan. Gagasan-gagasan dasar ini disusun dengan bantuan AI dan tetap terbuka untuk ditinjau.
+
+**GitHub Discussions belum dibuka.** IAH telah menyetujui draf Pedoman Diskusi Komunitas dan draf pemberitahuan keselamatan untuk ditinjau oleh komunitas.
 
 Kami menyambut gagasan, pertanyaan, dan kritik. Kami sedang menyiapkan ruang untuk berbagi gagasan dan berdiskusi tentang hal-hal yang tidak sensitif. Kami akan mengumumkannya di sini saat ruang itu siap.
 

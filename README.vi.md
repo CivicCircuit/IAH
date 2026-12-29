@@ -8,7 +8,7 @@
 
 [Tiếng Anh đơn giản](README.simple.md)
 
-[Tầm nhìn](VISION.vi.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.vi.md) · [Chính sách sử dụng AI](AI_USE_POLICY.vi.md) · [Quản trị](GOVERNANCE.vi.md) · [Cách đóng góp](CONTRIBUTING.vi.md) · [Bảo vệ trẻ em](CHILD_SAFEGUARDING.vi.md) · [Bảo mật](SECURITY.vi.md)
+[Tầm nhìn](VISION.vi.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.vi.md) · [Chính sách sử dụng AI](AI_USE_POLICY.vi.md) · [Quản trị](GOVERNANCE.vi.md) · [Cách đóng góp](CONTRIBUTING.vi.md) · [Bảo vệ trẻ em](CHILD_SAFEGUARDING.vi.md) · [Bảo mật](SECURITY.vi.md) · [Hướng dẫn thảo luận trong cộng đồng](COMMUNITY_DISCUSSIONS.md) · [Thông báo về an toàn](IAH-WELCOME-AND-SAFETY.md)
 
 **Tạo ra những gì giúp bảo toàn mạng sống con người. Làm cho hòa bình mang lại lợi ích thiết thực.**
 
@@ -61,6 +61,8 @@ Tất cả những người sáng lập, người đóng góp, nhà tài trợ, 
 ## Tình hình hiện nay
 
 IAH đang ở giai đoạn phát triển ban đầu. Những ý tưởng nền tảng này được soạn thảo với sự hỗ trợ của AI và vẫn đang được đưa ra để mọi người xem xét, góp ý.
+
+**GitHub Discussions vẫn chưa mở.** IAH đã phê duyệt dự thảo Hướng dẫn thảo luận trong cộng đồng và dự thảo thông báo về an toàn để đưa ra cho cộng đồng xem xét, góp ý.
 
 Chúng tôi hoan nghênh các ý tưởng, câu hỏi và ý kiến phản biện. Chúng tôi đang chuẩn bị một không gian để chia sẻ ý tưởng và thảo luận về những nội dung không nhạy cảm. Chúng tôi sẽ thông báo tại đây khi không gian này đã sẵn sàng.
 
