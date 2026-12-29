@@ -19,17 +19,18 @@ This policy is an initial draft. Before activities involving children or direct 
 - **Child safety first:** Put children's safety, dignity, rights, and what is best for them first.
 - **Prevention:** Do not help, allow, hide, or treat as normal child abuse, sexual exploitation, grooming, or sexual violence.
 - **Respect and privacy:** Protect children's personal information, images, stories, and details that could identify them. Collect and publish only what is needed and what you have proper permission to collect or publish.
-- **Psychological safety:** Children can be harmed without physical contact. Sexual comments, unwanted disclosure of sexual interest, grooming, pressure or threats, and violations of personal boundaries can cause harm and must be taken seriously.
+- **Psychological safety:** Children can be harmed without physical contact. Sexual comments, unwanted or inappropriate disclosure (making known) of sexual interest in a child, grooming, pressure or threats, and violations of personal boundaries can cause harm and must be taken seriously. A child's silence or lack of objection must not be treated as agreement.
 - **Accountability:** Handle concerns responsibly, protect people who report concerns from harm or punishment because they reported them (retaliation), and avoid putting affected children at risk of further harm.
 
 ## 3. Prohibited conduct
 
 Participants must not:
 
-- sexually abuse, exploit, groom, force or pressure, threaten, or harass a child;
+- abuse (including sexual abuse), exploit, groom, force or pressure, threaten, or harass a child;
 - treat children as sexual objects or involve them in sexual messages, images, or activities;
 - communicate or behave toward a child in ways intended to test, manipulate, or weaken appropriate personal boundaries for sexual purposes;
-- expose children to sexual attention, or express, suggest, or use sexual interest in a child in any way that puts the child at risk or causes harm;
+- expose children to sexual attention;
+- express, suggest, or use sexual interest in a child in any way that puts the child at risk or causes harm;
 - create, request, share, store, or promote child sexual abuse material;
 - help, hide, excuse, or encourage any of the conduct above; or
 - use IA Humanitaire activities, systems, events, or community spaces to gain inappropriate access to children.

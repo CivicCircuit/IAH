@@ -27,14 +27,14 @@ IAH must not develop, promote, or deploy AI for the following purposes. It must 
 - Enabling persecution, collective punishment, exploitation, or discrimination.
 - Making unsupported determinations that a person is a criminal or has committed abuse, inferring guilt from model scores, or automating accusations of abuse or crime.
 - Indiscriminate surveillance or tracking of people, including mass surveillance, or covert access to private communications.
-- Exposing sensitive personal data, survivors, children, evacuation routes, shelters, aid locations, or other information where disclosure creates unreasonable danger.
+- Disclosing information in a way that creates unreasonable danger, including sensitive personal data, information about survivors or children, and details of evacuation routes, shelters, or aid locations.
 - Presenting generated or inferred information as verified fact.
 - Replacing necessary professional judgement or emergency services.
 - Deciding who receives humanitarian assistance or how it is allocated, even with human confirmation.
 - Autonomously directing real-world rescue, evacuation, or crowd movement.
 - Ranking people by their perceived human worth.
 
-A humanitarian purpose or human approval cannot make a prohibited use acceptable. Ambiguous or otherwise permissible high-risk uses require careful review before work proceeds; this document does not authorise exceptions to law or fundamental rights.
+A humanitarian purpose or human approval cannot make a prohibited use acceptable. A proposed use must be carefully reviewed before work proceeds if it is unclear whether the use is permissible, or if the use is otherwise permissible but high-risk; this document does not authorise exceptions to law or fundamental rights.
 
 If IAH discovers that its work has enabled a prohibited use or caused harm, whether intentionally or unintentionally, it must take all reasonable and practicable steps to prevent further harm, address the harm already caused, correct the underlying problems, and prevent recurrence.
 
@@ -45,6 +45,8 @@ AI must not independently determine that a real-world location, crowd, evacuatio
 
 ## 5. Data and security
 Only use data that is appropriate for the task and lawfully available. Minimise collection, restrict access, set retention limits, and protect sensitive information. Do not upload confidential or identifying information to an AI service unless the use has been assessed and appropriate authorisation and safeguards are in place.
+
+Information sharing must take into account the risks of withholding information as well as disclosing it. Information necessary to protect people's lives and safety should reach those who need it in a timely and accessible manner, with appropriate safeguards against misuse, including misuse by people with authorised access.
 
 Consider model and software dependencies, access controls, logging, prompt injection, data leakage, misuse, and the consequences of a compromised system. Encryption alone does not resolve every security or privacy risk.
 

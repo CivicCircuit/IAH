@@ -19,17 +19,18 @@ This document is an initial policy draft. Before activities involving children o
 - **Child safety first:** Put children's safety, dignity, rights, and best interests first.
 - **Prevention:** Do not enable, facilitate, conceal, or normalize child abuse, sexual exploitation, grooming, or sexual violence.
 - **Respect and privacy:** Protect children's personal information, images, stories, and identifying details. Collect and publish only what is necessary and appropriately authorized.
-- **Psychological safety:** Recognize that harm can occur without physical contact. Sexualized comments, unwanted disclosure of sexual interest, grooming, coercion, and boundary violations can cause harm and must be taken seriously.
+- **Psychological safety:** Recognize that harm can occur without physical contact. Sexualized comments, unwanted or inappropriate disclosure of sexual interest in a child, grooming, coercion, and boundary violations can cause harm and must be taken seriously. A child's silence or lack of objection must not be interpreted as acceptance.
 - **Accountability:** Handle concerns responsibly, protect people who report concerns from retaliation, and avoid exposing affected children to further harm.
 
 ## 3. Prohibited conduct
 
 Participants must not:
 
-- sexually abuse, exploit, groom, coerce, threaten, or harass a child;
+- abuse (including sexual abuse), exploit, groom, coerce, threaten, or harass a child;
 - sexualize children or involve them in sexual communications, imagery, or activities;
 - communicate or behave toward a child in ways intended to test, manipulate, or erode appropriate boundaries for sexual purposes;
-- expose children to sexualized attention or disclose, imply, or use sexual interest in a child in a way that places the child at risk or causes harm;
+- expose children to sexualized attention;
+- disclose, imply, or use sexual interest in a child in a way that places the child at risk or causes harm;
 - create, request, share, store, or promote child sexual abuse material;
 - facilitate, conceal, excuse, or encourage any of the conduct above; or
 - use IA Humanitaire activities, systems, events, or community spaces to gain inappropriate access to children.
@@ -38,7 +39,7 @@ A child's apparent agreement does not make abuse or exploitation acceptable. Adu
 
 ## 4. Psychological safety and dignity
 
-IA Humanitaire recognizes that protecting children means more than preventing physical contact. Children should be able to grow and participate without being treated as sexual objects, pressured to respond to sexual attention, or made responsible for managing another person's sexual interests.
+IA Humanitaire recognizes that protecting children means more than preventing harmful physical contact. Children should be able to grow and participate without being treated as sexual objects, pressured to respond to sexual attention, or made responsible for managing another person's sexual interests.
 
 Information about a child's possible or actual experience of sexual targeting or abuse must be handled sensitively. Do not speculate about a child's experiences, disclose private information unnecessarily, or make public statements that could identify or further harm a child or survivor.
 

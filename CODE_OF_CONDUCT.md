@@ -93,7 +93,8 @@ Activities involving children must not begin until appropriate safeguarding meas
 
 ### 4.5 Privacy and data protection
 
-- Doxxing or publishing personal information without a legitimate, lawful, and appropriately justified basis.
+- Doxxing, including exposing a person's identity or other personal information in ways that put them at risk of harassment, intimidation, or other harm.
+- Publishing personal information without a legitimate, lawful, and appropriately justified basis.
 - Sharing private communications, identifying details, or sensitive data without authorization.
 - Using personal or humanitarian data for harassment, exploitation, discrimination, persecution, or targeting.
 - Circumventing agreed safeguards for sensitive information.
@@ -137,7 +138,9 @@ When a possible violation is reported, the people responsible for handling the c
 6. Take proportionate action based on the nature and seriousness of the conduct and the available evidence.
 7. Document significant decisions and consider whether further safeguards are needed.
 
-No person should be solely responsible for assessing a complaint concerning their own conduct. Where independent review is necessary but unavailable, the relevant activity should be paused or restricted until a credible review process can be established.
+No person may assess or decide a complaint concerning their own conduct. They may respond to allegations and provide relevant information, but must not determine the outcome of the review.
+
+Where independent review is necessary but unavailable, the affected activity must be paused or restricted until a credible review process can be established.
 
 Possible responses may include a request to stop specific conduct, a warning, content removal, temporary restrictions, suspension of access, or exclusion from project spaces.
 

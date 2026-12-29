@@ -11,7 +11,7 @@ This policy concerns security issues affecting IAH's code, repositories, website
 ## Responsible disclosure
 Please do not publish passwords, access tokens, private keys, personal data, or detailed instructions that would enable others to exploit a vulnerability.
 
-A private reporting route must be established and tested before IAH invites public vulnerability reports or operates systems that handle sensitive information. Until a monitored route is listed here, IAH cannot promise confidential receipt, acknowledgement, investigation, or a response time.
+A private reporting route must be established and tested before IAH invites members of the public to submit vulnerability reports or operates systems that handle sensitive information. Until a monitored route is listed here, IAH cannot promise confidential receipt, acknowledgement, investigation, or a response time.
 
 Public discussions, issues, and repository files are not private reporting routes. Do not post vulnerability details or sensitive information there.
 
@@ -32,6 +32,6 @@ Where capacity permits, IAH should assess reported issues according to severity 
 If a serious vulnerability creates an unacceptable risk and adequate mitigation is not available, IAH must pause or restrict the affected functionality or take it offline. Public disclosure should be coordinated with safety in mind and should not expose people to additional harm.
 
 ## Current limitations
-IAH is at an early stage of development. Its current work focuses on documentation and research. A dedicated security team, monitored vulnerability-reporting channel, incident-response service, and guaranteed response times are not currently in place. Work requiring safeguards or incident-response arrangements that IAH cannot provide must not proceed. Sensitive or high-risk systems must not be deployed until appropriate security and incident-handling arrangements are in place.
+IAH is at an early stage of development. Its current work focuses on documentation and research. A dedicated security team, monitored vulnerability-reporting channel, incident-response service, and guaranteed response times are not currently in place. Work requiring safeguards or incident-response arrangements that IAH cannot provide must not proceed. Systems that handle sensitive information, perform security-critical or safety-critical functions, or otherwise involve high risks must not be deployed until appropriate security and incident-handling arrangements are in place.
 
 See the [Governance Framework](GOVERNANCE.md) for the wider safeguarding and risk-management requirements and the [README](README.md) for the current participation arrangements.

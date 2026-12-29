@@ -57,7 +57,15 @@ The work of every person or organisation should be open to review. This applies 
 
 This applies to founders, maintainers (people who keep the project running), administrators, advisers, partners, and funders.
 
-People should have only the authority they need for their duties. When possible, important decisions should be open to review by someone who was not the only person responsible for making them.
+People should have only the authority they need for their duties. Important decisions must be recorded and remain open to review by someone who did not take part in making them and has no conflict of interest related to them.
+
+If an independent review cannot be arranged, the reasons must be recorded, and the decision must remain open to future review. Activities that require independent review must not go ahead if that review is unavailable.
+
+When independent review cannot be arranged, the project must record important decisions, the reasons for them, and the reasons why independent review is unavailable. An account of these matters that does not contain sensitive information must be made available to the public.
+
+Information that cannot safely or appropriately be shared must be stored securely so that it can be reviewed independently in the future. The reasons for not sharing information must also be recorded and remain open to review.
+
+The fact that there has been no independent review must never free anyone from being held accountable for a decision in the future.
 
 People should not be required to accept a decision just because a founder, administrator, expert, or majority made it.
 
@@ -89,7 +97,7 @@ People who raise concerns in good faith (honestly) should not face retaliation.
 
 Reports should be handled carefully, privately, and fairly, without favouring anyone. Information should be shared only as much as needed to look into and deal with the concern, while following the safety and legal requirements that apply.
 
-No person should review or decide a complaint about their own behaviour. They may respond to the claims and provide information that helps explain the issue. They must not decide the result of the review.
+No one may assess or decide a complaint about their own behaviour. They may respond to the claims and provide information that is relevant to the complaint, but they must not decide the result of the review.
 
 If independent review is needed but cannot take place, the activity concerned must be paused or limited. Work that requires such review must not go ahead until a review process that can be trusted is in place.
 

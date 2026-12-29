@@ -93,7 +93,8 @@ Activities involving children must not start until suitable measures to protect 
 
 ### 4.5 Privacy and data protection
 
-- Doxxing (revealing someone's personal information without justification) or publishing personal information without a legitimate, lawful, and properly justified reason.
+- Doxxing, including revealing who someone is or sharing other personal information in ways that put them at risk of harassment, intimidation (trying to frighten someone), or other harm.
+- Publishing personal information without a legitimate, lawful, and properly justified reason.
 - Sharing private messages or conversations, details that could identify people, or sensitive data without authorization.
 - Using personal or humanitarian data for harassment, exploitation, discrimination, persecution, or targeting.
 - Finding ways around agreed protections for sensitive information.
@@ -137,7 +138,9 @@ When someone reports a possible violation, the people responsible for handling t
 6. Take action that fits the type and seriousness of the conduct and the available evidence.
 7. Record important decisions and consider whether more safeguards are needed.
 
-No person should be the only one responsible for assessing a complaint about their own conduct. When an independent review is necessary but unavailable, the activity concerned should be paused or limited until a credible review process can be established.
+No one may assess or decide a complaint about their own behavior. They may respond to the claims and provide information that is relevant to the complaint, but they must not decide the result of the review.
+
+If independent review is needed but cannot take place, the activity concerned must be paused or limited until a review process that can be trusted is in place.
 
 Possible responses include asking someone to stop specific behavior, giving a warning, removing content, putting temporary limits on participation, suspending access, or excluding someone from project spaces.
 

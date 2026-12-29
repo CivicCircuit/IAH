@@ -57,7 +57,15 @@ No person or institution should be considered exempt from scrutiny because of th
 
 This principle applies to founders, maintainers, administrators, advisers, partners, and funders.
 
-Authority should be limited to what is necessary for a person's responsibilities. Where practicable, significant decisions should be open to review by someone who was not solely responsible for making them.
+Authority should be limited to what is necessary for a person's responsibilities. Significant decisions must be documented and remain open to review by someone who was not involved in making them and has no relevant conflict of interest.
+
+If independent review cannot be arranged, the reasons must be documented, and the decision must remain open to future review. This does not permit activities to proceed where independent review is required but unavailable.
+
+Where independent review cannot be arranged, significant decisions, their reasons, and the reasons why independent review is unavailable must be documented. A non-sensitive account of these matters must be made publicly available.
+
+Information that cannot safely or appropriately be disclosed must be retained securely for future independent review. The reasons for withholding information must themselves be documented and remain open to scrutiny.
+
+The absence of independent review must never exempt a decision from future accountability.
 
 People should not be required to accept a decision merely because it was made by a founder, administrator, expert, or majority.
 
@@ -89,7 +97,7 @@ People raising concerns in good faith should not be subjected to retaliation.
 
 Reports should be handled with appropriate care, confidentiality, and impartiality. Information should be shared only as necessary to assess and address the concern, subject to applicable safety and legal requirements.
 
-No person should assess or decide a complaint concerning their own conduct. They may respond to allegations and provide relevant information, but must not determine the outcome of the review.
+No person may assess or decide a complaint concerning their own conduct. They may respond to allegations and provide relevant information, but must not determine the outcome of the review.
 
 Where independent review is necessary but unavailable, the affected activity must be paused or restricted so that work requiring that review does not proceed until a credible review process can be established.
 
