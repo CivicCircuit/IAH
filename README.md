@@ -2,6 +2,10 @@
 
 [Simple English](README.simple.md)
 
+[Français](README.fr.md) · [简体中文](README.zh-Hans.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md)
+
+**Translation status:** AI-assisted public drafts (r4). Native-speaker and relevant specialist review is pending. The standard English text is authoritative. The translations are not approved for operational humanitarian use.
+
 [Vision](VISION.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [AI Use Policy](AI_USE_POLICY.md) · [Governance](GOVERNANCE.md) · [Contributing](CONTRIBUTING.md) · [Child Safeguarding](CHILD_SAFEGUARDING.md) · [Security](SECURITY.md)
 
 **Build what keeps people alive. Make peace work.**
