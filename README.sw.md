@@ -4,7 +4,7 @@
 
 [Kiingereza rahisi](README.simple.md)
 
-[Dira](VISION.sw.md) · [Kanuni za Maadili na Mwenendo](CODE_OF_CONDUCT.sw.md) · [Sera ya Matumizi ya Akili Bandia](AI_USE_POLICY.sw.md) · [Utawala](GOVERNANCE.sw.md) · [Kuchangia](CONTRIBUTING.sw.md) · [Ulinzi wa watoto dhidi ya madhara](CHILD_SAFEGUARDING.sw.md) · [Usalama](SECURITY.sw.md)
+[Dira](VISION.sw.md) · [Kanuni za Maadili na Mwenendo](CODE_OF_CONDUCT.sw.md) · [Sera ya Matumizi ya Akili Bandia](AI_USE_POLICY.sw.md) · [Utawala](GOVERNANCE.sw.md) · [Kuchangia](CONTRIBUTING.sw.md) · [Ulinzi wa watoto dhidi ya madhara](CHILD_SAFEGUARDING.sw.md) · [Usalama](SECURITY.sw.md) · [Miongozo ya mijadala ya jamii](COMMUNITY_DISCUSSIONS.md) · [Tangazo kuhusu usalama](IAH-WELCOME-AND-SAFETY.md)
 
 **Jenga kile kinachowawezesha watu kuendelea kuishi. Fanya amani izae matunda.**
 
@@ -57,6 +57,8 @@ Hakuna mwanzilishi, mchangiaji wala mfadhili anayepaswa kuwa nje ya wigo wa uchu
 ## Tulipofikia
 
 IAH iko katika hatua za mwanzo za maendeleo yake. Mawazo haya ya msingi yameandaliwa kwa msaada wa akili bandia na bado yako wazi kwa mapitio.
+
+**GitHub Discussions bado haijafunguliwa.** IAH imeidhinisha rasimu ya miongozo ya mijadala ya jamii na rasimu ya tangazo kuhusu usalama ili jamii iweze kuzipitia.
 
 Tunakaribisha mawazo, maswali na ukosoaji. Tunaandaa jukwaa la mawazo na mijadala isiyohusu mambo nyeti, na tutalitangaza hapa litakapokuwa tayari.
 

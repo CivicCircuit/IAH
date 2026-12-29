@@ -4,7 +4,7 @@
 
 [Inglés sencillo](README.simple.md)
 
-[Visión](VISION.es.md) · [Código de conducta](CODE_OF_CONDUCT.es.md) · [Política de uso de la IA](AI_USE_POLICY.es.md) · [Gobernanza](GOVERNANCE.es.md) · [Cómo contribuir](CONTRIBUTING.es.md) · [Salvaguarda de la infancia](CHILD_SAFEGUARDING.es.md) · [Seguridad](SECURITY.es.md)
+[Visión](VISION.es.md) · [Código de conducta](CODE_OF_CONDUCT.es.md) · [Política de uso de la IA](AI_USE_POLICY.es.md) · [Gobernanza](GOVERNANCE.es.md) · [Cómo contribuir](CONTRIBUTING.es.md) · [Salvaguarda de la infancia](CHILD_SAFEGUARDING.es.md) · [Seguridad](SECURITY.es.md) · [Directrices para los debates de la comunidad](COMMUNITY_DISCUSSIONS.md) · [Aviso de seguridad](IAH-WELCOME-AND-SAFETY.md)
 
 **Construyamos lo que mantiene con vida a las personas. Hagamos que la paz funcione.**
 
@@ -57,6 +57,8 @@ Ninguna persona fundadora, colaboradora o donante, ninguna institución ni ning�
 ## En qué punto estamos
 
 IAH se encuentra en una etapa temprana de desarrollo. Estas ideas fundacionales se han elaborado con ayuda de la IA y siguen abiertas a revisión.
+
+**GitHub Discussions aún no está abierto.** IAH ha aprobado los borradores de las directrices para los debates de la comunidad y del aviso de seguridad para que la comunidad los revise.
 
 Agradecemos las ideas, las preguntas y las críticas. Estamos preparando un espacio para compartir ideas y debatir sobre cuestiones que no sean sensibles. Lo anunciaremos aquí cuando esté listo.
 

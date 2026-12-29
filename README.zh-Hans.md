@@ -4,7 +4,7 @@
 
 [简明英语版](README.simple.md)
 
-[愿景](VISION.zh-Hans.md) · [行为准则](CODE_OF_CONDUCT.zh-Hans.md) · [人工智能使用政策](AI_USE_POLICY.zh-Hans.md) · [治理](GOVERNANCE.zh-Hans.md) · [如何贡献力量](CONTRIBUTING.zh-Hans.md) · [儿童保护](CHILD_SAFEGUARDING.zh-Hans.md) · [安全](SECURITY.zh-Hans.md)
+[愿景](VISION.zh-Hans.md) · [行为准则](CODE_OF_CONDUCT.zh-Hans.md) · [人工智能使用政策](AI_USE_POLICY.zh-Hans.md) · [治理](GOVERNANCE.zh-Hans.md) · [如何贡献力量](CONTRIBUTING.zh-Hans.md) · [儿童保护](CHILD_SAFEGUARDING.zh-Hans.md) · [安全](SECURITY.zh-Hans.md) · [社区讨论指南](COMMUNITY_DISCUSSIONS.md) · [安全须知](IAH-WELCOME-AND-SAFETY.md)
 
 **创造能让人活下去的事物。让和平发挥作用。**
 
@@ -57,6 +57,8 @@ IA Humanitaire（IAH）是一项刚刚起步的人道主义倡议，致力于探
 ## 我们的现状
 
 IAH 尚处于发展初期。这些创立之初的理念是在人工智能的协助下整理成文的，仍欢迎各方审阅。
+
+**GitHub Discussions 尚未开放。** IAH 已批准将《社区讨论指南》和《安全须知》的草案提交社区审阅。
 
 欢迎大家提出想法、疑问和批评。我们正在筹备一个供大家分享非敏感想法、讨论非敏感话题的空间，准备就绪后会在这里公布。
 

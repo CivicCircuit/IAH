@@ -6,7 +6,7 @@
 
 **Intelligence Artificielle Humanitaire (IA Humanitaire)**  
 **Version :** 0.1  
-**Statut :** Première ébauche — les dispositifs de protection des enfants et de signalement ne sont pas encore opérationnels
+**Statut :** Projet de politique approuvé pour examen par la communauté. Un examen par des spécialistes de la protection des enfants reste nécessaire. Les dispositifs de protection des enfants et de signalement ne sont pas encore opérationnels. GitHub Discussions n’est pas encore ouvert.
 
 ## 1. Objet
 
@@ -46,6 +46,10 @@ IA Humanitaire reconnaît que la protection des enfants va au-delà de la préve
 Les informations selon lesquelles un enfant a été ou pourrait avoir été pris pour cible à des fins sexuelles ou victime d’abus doivent être traitées avec tact. Ne faites pas de suppositions sur ce qu’un enfant a vécu, ne divulguez pas inutilement d’informations privées et ne faites pas de déclarations publiques qui pourraient permettre d’identifier un enfant ou une personne survivante ou leur causer un préjudice supplémentaire.
 
 ## 5. Prévention et participation en toute sécurité
+
+Les enfants et les jeunes apportent leurs connaissances, leurs compétences et leurs idées à la construction de la paix. Ils peuvent lire les documents publics partout où ils sont autorisés à y accéder. Leurs contributions aux discussions publiques générales sont les bienvenues si elles sont adaptées à leur âge, si les conditions d’âge de la plateforme sont respectées et si les mesures de protection nécessaires sont en place. Il est interdit de retirer une contribution sans danger au seul motif de l’âge de la personne qui en est à l’origine.
+
+Une contribution publique ne vaut pas autorisation de prendre directement contact. Toutes les exigences relatives aux activités impliquant des enfants s’appliquent aux contacts en ligne avec un enfant, même dans une discussion publique, ainsi qu’aux activités organisées telles que le mentorat et les échanges entre jeunes. Si les mesures de protection nécessaires font défaut ou si un doute subsiste à leur sujet, limitez ou suspendez l’interaction concernée. Les adultes doivent maintenir des limites appropriées. Il n’incombe jamais aux enfants d’empêcher qu’on les exploite.
 
 Dès la planification de toute activité impliquant des enfants, y compris les contacts en ligne avec des enfants ou les travaux portant sur leurs informations personnelles, les organisateurs doivent évaluer les risques et mettre en place des mesures de protection appropriées. Avant le début de l’activité, les risques doivent avoir été évalués, des mesures de protection et un encadrement appropriés doivent être en place, tout consentement et tout assentiment requis doivent avoir été obtenus, la responsabilité de la protection des enfants doit avoir été attribuée et un canal de signalement sûr doit être disponible. Si ces dispositions ne peuvent être prises, l’activité ne doit pas avoir lieu.
 

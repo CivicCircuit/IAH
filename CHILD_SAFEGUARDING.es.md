@@ -6,7 +6,7 @@
 
 **Intelligence Artificielle Humanitaire (IA Humanitaire)**  
 **Versión:** 0.1  
-**Estado:** Borrador inicial. Los mecanismos de salvaguarda y comunicación de inquietudes aún no están en funcionamiento.
+**Estado:** Borrador aprobado para su revisión por la comunidad. Sigue siendo necesaria una revisión por parte de especialistas en salvaguarda de la infancia. Los mecanismos de salvaguarda y comunicación de inquietudes aún no están en funcionamiento. GitHub Discussions aún no está abierto.
 
 ## 1. Propósito
 
@@ -46,6 +46,10 @@ IA Humanitaire reconoce que proteger a los niños y las niñas implica más que 
 Se debe tratar con sensibilidad la información sobre situaciones en las que un niño o una niña haya sido o pueda haber sido blanco de acciones con fines sexuales o víctima de abusos. No se debe especular sobre las experiencias de un niño o una niña, revelar información privada sin necesidad ni hacer declaraciones públicas que puedan identificar a un niño, una niña o una persona superviviente o causarles más daño.
 
 ## 5. Prevención y participación segura
+
+Los niños, las niñas y las personas jóvenes aportan conocimientos, habilidades e ideas a la construcción de la paz. Pueden leer los materiales públicos donde se les permita acceder a ellos. Sus aportaciones a los debates públicos generales son bienvenidas cuando son adecuadas para su edad, se cumplen los requisitos de edad de la plataforma y están en funcionamiento las medidas de protección necesarias. Se prohíbe retirar una aportación segura únicamente por la edad de quien la hizo.
+
+Una aportación pública no autoriza el contacto directo. Todos los requisitos para las actividades que involucran a niños o niñas se aplican al contacto en línea con un niño o una niña, incluso en un debate público, y a las actividades organizadas, como las mentorías y los intercambios juveniles. Si faltan las medidas de protección necesarias o hay dudas sobre ellas, se debe limitar o suspender temporalmente la interacción afectada. Las personas adultas deben mantener límites adecuados. Los niños y las niñas nunca son responsables de impedir que se les explote.
 
 Al planificar cualquier actividad que involucre a niños o niñas, incluido el contacto en línea con ellos o el trabajo con su información personal, quienes la organizan deben evaluar los riesgos y establecer medidas de protección adecuadas. Antes de que comience la actividad, se deben haber evaluado los riesgos, deben estar en funcionamiento las medidas de protección y la supervisión adecuadas, se deben haber obtenido el consentimiento y el asentimiento que se requieran, se debe haber designado a quien asumirá la responsabilidad de la salvaguarda y debe haber una vía segura para comunicar inquietudes. Cuando no sea posible contar con estos mecanismos, la actividad no debe llevarse a cabo.
 

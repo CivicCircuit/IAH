@@ -6,7 +6,7 @@
 
 **Intelligence Artificielle Humanitaire (IA Humanitaire)**  
 **Toleo:** 0.1  
-**Hali:** Rasimu ya awali. Taratibu za ulinzi dhidi ya madhara na za kutoa taarifa bado hazijaanza kutumika.
+**Hali:** Rasimu imeidhinishwa ili jamii iweze kuipitia. Bado inahitaji kupitiwa na wataalamu wa ulinzi dhidi ya madhara. Taratibu za ulinzi dhidi ya madhara na za kutoa taarifa bado hazijaanza kutumika. GitHub Discussions bado haijafunguliwa.
 
 ## 1. Madhumuni
 
@@ -46,6 +46,10 @@ IA Humanitaire inatambua kwamba kuwalinda watoto kunahusisha zaidi ya kuzuia mgu
 Ni lazima taarifa kuhusu mtoto ambaye huenda alilengwa kwa madhumuni ya kingono au alitendewa ukatili, au ambaye kwa hakika alipatwa na mojawapo ya mambo hayo, zishughulikiwe kwa uangalifu na kwa kuzingatia hisia zake. Usikisie yaliyompata mtoto, kufichua taarifa za faragha bila ulazima au kutoa kauli hadharani zinazoweza kumtambulisha mtoto au manusura au kumsababishia madhara zaidi.
 
 ## 5. Kuzuia madhara na kushiriki kwa usalama
+
+Watoto na vijana huchangia maarifa, ujuzi na mawazo katika kujenga amani. Wanaweza kusoma nyenzo za umma popote wanaporuhusiwa kuzifikia. Tunakaribisha michango inayolingana na umri wao katika mijadala ya jumla iliyo wazi kwa umma ikiwa masharti ya jukwaa kuhusu umri yametimizwa na hatua za ulinzi zinazohitajika zimewekwa. Hairuhusiwi kuondoa mchango salama kwa sababu tu ya umri wa aliyeutoa.
+
+Kutoa mchango hadharani hakutoi idhini ya kuwasiliana moja kwa moja. Masharti yote ya shughuli zinazohusisha watoto yanatumika pia katika mawasiliano ya mtandaoni na mtoto, hata katika mjadala wa hadhara, na katika shughuli zilizopangwa kama vile kutoa ushauri na mwongozo na kuendesha programu za kubadilishana vijana. Ikiwa hatua za ulinzi zinazohitajika hazipo au kuna shaka yoyote kuzihusu, ni lazima mwingiliano husika uwekewe mipaka au usitishwe kwa muda. Watu wazima lazima wadumishe mipaka inayofaa. Kamwe si jukumu la watoto kuzuia wengine kuwanyonya.
 
 Katika hatua ya kupanga shughuli yoyote inayohusisha watoto, ikiwemo kuwasiliana nao mtandaoni au kufanya kazi inayohusisha taarifa zao binafsi, ni lazima waandaaji watathmini hatari na kuweka hatua zinazofaa za ulinzi. Kabla ya shughuli kuanza, ni lazima hatari ziwe zimetathminiwa, hatua zinazofaa za ulinzi na usimamizi unaofaa viwe vimewekwa, ridhaa yoyote inayohitajika iwe imepatikana na mtoto mwenyewe awe amekubali kushiriki pale inapohitajika, jukumu la ulinzi dhidi ya madhara liwe limekabidhiwa na njia salama ya kutoa taarifa iwepo. Ikiwa mipango hiyo haiwezi kuwekwa, hairuhusiwi kufanya shughuli hiyo.
 
