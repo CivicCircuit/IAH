@@ -2,9 +2,9 @@
 
 [English](README.md)
 
-[Français](README.fr.md) · [简体中文](README.zh-Hans.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md)
+[Français](README.fr.md) · [简体中文](README.zh-Hans.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [دری](README.prs.md) · [پښتو](README.ps.md) · [မြန်မာဘာသာ](README.my.md) · [Українська](README.uk.md) · [Soomaali](README.so.md) · [Русский](README.ru.md)
 
-**About the translations:** AI helped create these draft translations (r4). Native speakers and specialists still need to check them. The standard English document is the main reference. Do not treat these translations as approved for humanitarian operations.
+**About the translations:** AI helped create these draft translations (Wave 1 r4 and Wave 2 r1). Native speakers and specialists still need to check them. The standard English document is the main reference. Do not treat these translations as approved for humanitarian operations.
 
 [Vision](VISION.simple.md) · [Code of Conduct](CODE_OF_CONDUCT.simple.md) · [AI Use Policy](AI_USE_POLICY.simple.md) · [Governance](GOVERNANCE.simple.md) · [Contributing](CONTRIBUTING.simple.md) · [Child Safeguarding](CHILD_SAFEGUARDING.simple.md) · [Security](SECURITY.simple.md)
 
