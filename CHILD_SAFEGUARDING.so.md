@@ -10,7 +10,7 @@
 
 **Intelligence Artificielle Humanitaire (IA Humanitaire)**  
 **Nuqulka:** 0.1  
-**Xaaladda:** Qabyo-qoraal bilow ah. Habraacyada ilaalinta iyo soo sheegidda arrimaha walaaca leh weli ma shaqeeyaan
+**Xaaladda:** Qabyo-qoraalka waa la ansixiyey si ay bulshadu dib ugu eegto. Weli waxaa loo baahan yahay inay dib u eegaan khubaro ku takhasustay ka ilaalinta carruurta waxyeellada. Habraacyada ilaalinta iyo soo sheegidda arrimaha walaaca leh weli ma shaqeeyaan. GitHub Discussions weli lama furin.
 
 ## 1. Ujeeddo
 
@@ -50,6 +50,10 @@ IA Humanitaire waxay garowsan tahay in ilaalinta carruurtu ka ballaaran tahay ka
 Macluumaadka ku saabsan in ilmo bartilmaameed u noqday dano galmo ama loo geystay xadgudub, ama ay suuragal tahay in waxyaabahaas ay ku dhaceen, waa in loo maareeyaa si dareen leh oo taxaddar leh. Ha mala-awaalin waxa ilmo soo maray, ha shaacin macluumaad gaar ah oo aan loo baahnayn in la shaaciyo, hana u sheegin dadweynaha wax keeni kara in la aqoonsado ama waxyeello kale loo geysto ilmo ama qof ka badbaaday waxyeello.
 
 ## 5. Ka hortag iyo ka qaybgal badbaado leh
+
+Carruurta iyo dhallinyaradu waxay nabad-dhiska ku biiriyaan aqoon, xirfado iyo fikrado. Waxay akhrisan karaan agabka dadweynaha meel kasta oo loo oggol yahay inay ka helaan. Waxaan soo dhoweynaynaa inay doodaha guud ee dadweynaha u furan ku biiriyaan wax ku habboon da’dooda marka la buuxiyo shuruudaha da’da ee madasha oo la hirgeliyo tallaabooyinka ilaalineed ee loo baahan yahay. Lama oggola in wax aan khatar lahayn oo la soo gudbiyey meesha laga saaro da’da qofka soo gudbiyey oo keliya awgeed.
+
+In si fagaare ah wax loo wadaago ma aha oggolaansho xiriir toos ah. Dhammaan shuruudaha khuseeya hawlaha ay carruuri ku lug leeyihiin waxay khuseeyaan xiriirka ilmo lagula yeesho internetka, xataa marka lagu jiro dood dadweyne, iyo hawlaha abaabulan sida hagidda iyo barnaamijyada isweydaarsiga dhallinyarada. Haddii tallaabooyinka ilaalineed ee loo baahan yahay ay maqan yihiin ama uu shaki ka jiro, xaddid ama si ku meel gaar ah u haki wada macaamilka ay arrintu khusayso. Dadka waaweyn waa inay dhowraan xuduudaha ku habboon. Carruurtu marna mas’uul kama aha inay ka hortagaan in iyaga la dhiigmiirto.
 
 Marka la qorshaynayo hawl kasta oo ay carruuri ku lug leeyihiin, oo ay ka mid yihiin in carruurta lagula xiriiro internetka ama laga shaqeeyo macluumaadkooda gaarka ah, waa in qabanqaabiyayaashu qiimeeyaan khataraha oo dejiyaan tallaabooyin ilaalineed oo ku habboon. Inta aan hawsha la bilaabin, waa in khataraha la qiimeeyey, tallaabooyinka ilaalinta iyo kormeerka ku habboonna la hirgeliyey, la helay oggolaansho kasta oo loo baahan yahay iyo raalli ahaanshaha ilmaha laftiisa marka loo baahdo, la magacaabay cidda mas’uulka ka ah ilaalinta, uuna jiro marin si badbaado leh wax loogu soo sheegi karo. Haddii habraacyadan aan la suurtagelin karin, hawshu waa inaysan socon.
 

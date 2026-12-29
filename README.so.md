@@ -8,7 +8,7 @@
 
 [Ingiriisi fudud](README.simple.md)
 
-[Himilada](VISION.so.md) · [Xeerka anshaxa](CODE_OF_CONDUCT.so.md) · [Siyaasadda adeegsiga AI](AI_USE_POLICY.so.md) · [Maamulka](GOVERNANCE.so.md) · [Sida wax loogu biiriyo](CONTRIBUTING.so.md) · [Ka ilaalinta carruurta waxyeellada](CHILD_SAFEGUARDING.so.md) · [Amniga](SECURITY.so.md)
+[Himilada](VISION.so.md) · [Xeerka anshaxa](CODE_OF_CONDUCT.so.md) · [Siyaasadda adeegsiga AI](AI_USE_POLICY.so.md) · [Maamulka](GOVERNANCE.so.md) · [Sida wax loogu biiriyo](CONTRIBUTING.so.md) · [Ka ilaalinta carruurta waxyeellada](CHILD_SAFEGUARDING.so.md) · [Amniga](SECURITY.so.md) · [Habraacyada doodaha bulshada](COMMUNITY_DISCUSSIONS.md) · [Ogeysiiska badbaadada](IAH-WELCOME-AND-SAFETY.md)
 
 **Dhis waxa dadka nolosha ku haya. Nabadda ka dhig mid miro dhalisa.**
 
@@ -61,6 +61,8 @@ Ma habboona in aasaase, qof wax ku biiriya, deeq-bixiye, hay’ad ama nidaam AI 
 ## Halka aan marayno
 
 IAH waxay ku jirtaa marxalad hore oo horumarineed. Fikradahan aasaasiga ah waxaa lagu diyaariyey caawinta AI, welina waxay u furan yihiin dib u eegis.
+
+**GitHub Discussions weli lama furin.** IAH waxay ansixisay qabyo-qoraalka habraacyada doodaha bulshada iyo qabyo-qoraalka ogeysiiska badbaadada si ay bulshadu dib ugu eegto.
 
 Waan soo dhoweynaynaa fikradaha, su’aalaha iyo dhaliisha. Waxaan diyaarinaynaa goob loogu talagalay fikrado iyo doodo aan xasaasi ahayn, halkanna ayaan kaga dhawaaqi doonnaa marka ay diyaar noqoto.
 
