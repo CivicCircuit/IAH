@@ -140,7 +140,7 @@ When a possible violation is reported, the people responsible for handling the c
 
 No person may assess or decide a complaint concerning their own conduct. They may respond to allegations and provide relevant information, but must not determine the outcome of the review.
 
-Where independent review is necessary but unavailable, the affected activity must be paused or restricted until a credible review process can be established.
+Where independent review is necessary but unavailable, the affected activity must be paused or restricted. Work requiring that review must not proceed until the required independent review has been completed through a credible process and any necessary safeguards are in place.
 
 Possible responses may include a request to stop specific conduct, a warning, content removal, temporary restrictions, suspension of access, or exclusion from project spaces.
 

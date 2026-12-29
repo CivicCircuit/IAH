@@ -99,7 +99,7 @@ Reports should be handled with appropriate care, confidentiality, and impartiali
 
 No person may assess or decide a complaint concerning their own conduct. They may respond to allegations and provide relevant information, but must not determine the outcome of the review.
 
-Where independent review is necessary but unavailable, the affected activity must be paused or restricted so that work requiring that review does not proceed until a credible review process can be established.
+Where independent review is necessary but unavailable, the affected activity must be paused or restricted. Work requiring that review must not proceed until the required independent review has been completed through a credible process and any necessary safeguards are in place.
 
 The project must distinguish between substantiated findings, allegations, and unresolved questions. Concerns should be assessed fairly; unverified allegations must not be presented as established facts.
 

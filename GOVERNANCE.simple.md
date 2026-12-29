@@ -99,7 +99,7 @@ Reports should be handled carefully, privately, and fairly, without favouring an
 
 No one may assess or decide a complaint about their own behaviour. They may respond to the claims and provide information that is relevant to the complaint, but they must not decide the result of the review.
 
-If independent review is needed but cannot take place, the activity concerned must be paused or limited. Work that requires such review must not go ahead until a review process that can be trusted is in place.
+If independent review is needed but cannot take place, the activity concerned must be paused or limited. Work that requires such review must not go ahead until the required independent review has been completed through a process that can be trusted and any necessary safeguards are in place.
 
 The project must make clear what the evidence supports, what someone claims has happened, and what is still uncertain. Concerns should be considered fairly. Claims of wrongdoing that have not been checked and confirmed must not be presented as facts.
 

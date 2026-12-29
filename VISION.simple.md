@@ -122,7 +122,7 @@ We commit to making room for honest criticism. We will record important decision
 
 We want to be open about our goals, methods, decisions, findings, mistakes, and limits. We must do this while protecting personal identities and sensitive information. People should be able to contribute without making their personal identities public. They may use a different name, called a pseudonym. Using a different name must never remove a person's responsibility for their actions or prevent appropriate examination of their conduct.
 
-Protecting children and other people who may be at risk of abuse or exploitation is an essential part of our mission. Nobody should judge a complaint about their own actions. Sometimes it is necessary to have a review by someone independent or to provide protection. If we cannot provide the necessary review or protection, we must pause the affected work.
+Protecting children and other people who may be at risk of abuse or exploitation is an essential part of our mission. No one may assess or decide a complaint about their own actions. Sometimes it is necessary to have a review by someone independent or to provide protection. If we cannot provide the necessary review or protection, we must pause the affected work.
 
 We will not treat criticism as wrongdoing just because it questions the project or its leaders. We must never threaten, punish, or harm people for raising concerns honestly.
 

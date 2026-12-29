@@ -118,7 +118,7 @@ We commit to making room for good-faith criticism, recording important decisions
 
 We aim to be transparent about our purposes, methods, decisions, findings, mistakes, and limitations while protecting personal identities and sensitive information. People should be able to contribute without making their personal identities public. The use of a pseudonym must not remove accountability or shield anyone from appropriate scrutiny.
 
-Protecting children and other people who may be at risk of abuse or exploitation is an essential part of our mission. Nobody should judge a complaint about their own conduct. If necessary independent review or protection is unavailable, the affected work must pause.
+Protecting children and other people who may be at risk of abuse or exploitation is an essential part of our mission. Nobody may assess or decide a complaint concerning their own conduct. If necessary independent review or protection is unavailable, the affected work must pause.
 
 We will not treat criticism as misconduct merely because it challenges the project or its leadership. Retaliation against people who raise concerns in good faith is incompatible with our mission.
 

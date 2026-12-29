@@ -140,7 +140,7 @@ When someone reports a possible violation, the people responsible for handling t
 
 No one may assess or decide a complaint about their own behavior. They may respond to the claims and provide information that is relevant to the complaint, but they must not decide the result of the review.
 
-If independent review is needed but cannot take place, the activity concerned must be paused or limited until a review process that can be trusted is in place.
+If independent review is needed but cannot take place, the activity concerned must be paused or limited. Work that requires such review must not go ahead until the required independent review has been completed through a process that can be trusted and any necessary safeguards are in place.
 
 Possible responses include asking someone to stop specific behavior, giving a warning, removing content, putting temporary limits on participation, suspending access, or excluding someone from project spaces.
 
