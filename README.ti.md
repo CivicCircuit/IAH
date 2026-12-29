@@ -8,7 +8,7 @@
 
 [ብቐሊል ቋንቋ እንግሊዝ](README.simple.md)
 
-[ራእይ](VISION.ti.md) · [ስነ ምግባር](CODE_OF_CONDUCT.ti.md) · [ፖሊሲ ኣጠቓቕማ ሰብ ሰርሖ ብልሒ](AI_USE_POLICY.ti.md) · [ምምሕዳር](GOVERNANCE.ti.md) · [ኣበርክቶ ምግባር](CONTRIBUTING.ti.md) · [ንቖልዑ ካብ ጉድኣት ምሕላው](CHILD_SAFEGUARDING.ti.md) · [ድሕነት ስርዓታት](SECURITY.ti.md)
+[ራእይ](VISION.ti.md) · [ስነ ምግባር](CODE_OF_CONDUCT.ti.md) · [ፖሊሲ ኣጠቓቕማ ሰብ ሰርሖ ብልሒ](AI_USE_POLICY.ti.md) · [ምምሕዳር](GOVERNANCE.ti.md) · [ኣበርክቶ ምግባር](CONTRIBUTING.ti.md) · [ንቖልዑ ካብ ጉድኣት ምሕላው](CHILD_SAFEGUARDING.ti.md) · [ድሕነት ስርዓታት](SECURITY.ti.md) · [መምርሒታት ዘተ ማሕበረሰብ](COMMUNITY_DISCUSSIONS.md) · [ሓበሬታ ብዛዕባ ድሕነት](IAH-WELCOME-AND-SAFETY.md)
 
 **ህይወት ሰባት ዝዕቅብ ህነጹ። ሰላም ፍረ ከም ዝህብ ግበሩ።**
 
@@ -61,6 +61,8 @@ IA Humanitaire (IAH) ሓድሽ ሰብኣዊ ተበግሶ እዩ። ሰብ ሰር
 ## ኣብዚ እዋን እንርከበሉ ደረጃ
 
 IAH ኣብ መጀመርታ ደረጃ ዕብየቱ ይርከብ። እዞም መሰረታውያን ሓሳባት ብሓገዝ ሰብ ሰርሖ ብልሒ ተዳልዮም፡ ንግምገማ ድማ ክፉታት እዮም።
+
+**GitHub Discussions ገና ኣይተኸፍተን።** IAH ንድፍታት መምርሒታት ዘተ ማሕበረሰብን ሓበሬታ ብዛዕባ ድሕነትን እቲ ማሕበረሰብ ንኽግምግሞም ኣጽዲቑ።
 
 ሓሳባት፡ ሕቶታትን ነቐፌታን ብሓጎስ ንቕበል። ተኣፋፍነት ዘይብሎም ሓሳባት ንምክፋልን ንምዝታይን ዝኸውን ቦታ ነዳሉ ኣለና። ምስ ተዳለወ ኣብዚ ከነፍልጥ ኢና።
 

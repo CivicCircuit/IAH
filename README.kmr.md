@@ -8,7 +8,7 @@
 
 [Îngilîziya hêsan](README.simple.md)
 
-[Dîtina me](VISION.kmr.md) · [Rêzikên reftarê](CODE_OF_CONDUCT.kmr.md) · [Siyaseta bikaranîna jîriya çêkirî](AI_USE_POLICY.kmr.md) · [Rêvebirin](GOVERNANCE.kmr.md) · [Beşdarî kirin](CONTRIBUTING.kmr.md) · [Parastina zarokan](CHILD_SAFEGUARDING.kmr.md) · [Ewlehî](SECURITY.kmr.md)
+[Dîtina me](VISION.kmr.md) · [Rêzikên reftarê](CODE_OF_CONDUCT.kmr.md) · [Siyaseta bikaranîna jîriya çêkirî](AI_USE_POLICY.kmr.md) · [Rêvebirin](GOVERNANCE.kmr.md) · [Beşdarî kirin](CONTRIBUTING.kmr.md) · [Parastina zarokan](CHILD_SAFEGUARDING.kmr.md) · [Ewlehî](SECURITY.kmr.md) · [Rêbernameya nîqaşên civakê](COMMUNITY_DISCUSSIONS.md) · [Agahdariya derbarê selametiyê de](IAH-WELCOME-AND-SAFETY.md)
 
 **Tiştên ku mirovan zindî dihêlin ava bikin. Bikin ku aşitî encam bide.**
 
@@ -61,6 +61,8 @@ Divê tu damezrîner, beşdar, bexşkar, sazî an pergala jîriya çêkirî ji l
 ## Rewşa me ya niha
 
 IAH di qonaxa destpêkê ya pêşketina xwe de ye. Ev ramanên bingehîn bi alîkariya jîriya çêkirî hatine amadekirin û hîn jî ji vekolînê re vekirî ne.
+
+**GitHub Discussions hîn nehatiye vekirin.** IAH pêşnivîsên rêbernameya nîqaşên civakê û agahdariya derbarê selametiyê de pejirandine da ku civak li wan bikole.
 
 Em pêşwaziya raman, pirs û rexneyan dikin. Em ji bo raman û nîqaşên nehestiyar qadekê amade dikin û dema ku amade bibe em ê li vir ragihînin.
 

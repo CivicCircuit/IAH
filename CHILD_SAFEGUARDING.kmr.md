@@ -10,7 +10,7 @@
 
 **Intelligence Artificielle Humanitaire (IA Humanitaire)**  
 **Guherto:** 0.1  
-**Rewş:** Pêşnivîsa destpêkê, rêkarên parastinê û ragihandina fikaran hîn neketine kar
+**Rewş:** Pêşnivîs hatiye pejirandin da ku civak lê bikole. Hîn jî pêwîst e ku pisporên parastina zarokan lê bikolin. Rêkarên parastinê û ragihandina fikaran hîn neketine kar. GitHub Discussions hîn nehatiye vekirin.
 
 ## 1. Armanc
 
@@ -50,6 +50,10 @@ IA Humanitaire qebûl dike ku parastina zarokan ji pêşîgirtina li têkiliya l
 Dibe ku zarokek ji bo mebestên cinsî hatibe armancgirtin an rastî destdirêjiyê hatibe. Çi ev tişt bi rastî qewimîbin çi tenê îhtîmalek bin, pêwîst e ku mirov bi agahiyên derbarê vê ezmûna zarokî de bi hestiyarî reftar bike. Derbarê tiştên ku bi serê zarokekî de hatine texmînan nekin, agahiyên taybet bê hewceyî eşkere nekin û daxuyaniyên giştî yên ku dikarin nasnameya zarokekî an kesekî ku xelas bûye eşkere bikin an zirara zêdetir bidin wan nedin.
 
 ## 5. Pêşîgirtin û beşdariya ewle
+
+Zarok û ciwan bi zanîn, jêhatîbûn û ramanên xwe beşdarî avakirina aşitiyê dibin. Li her derê ku destûra gihîştinê hebe, ew dikarin materyalên ku ji her kesî re vekirî ne bixwînin. Em pêşwaziya beşdariya wan a li gorî temenê wan di nîqaşên giştî yên ji her kesî re vekirî de dikin, bi şertê ku şertên platformê yên derbarê temenî de hatibin bicihanîn û tedbîrên parastinê yên pêwîst di kar de bin. Nabe ku tiştekî ewle yê ku kesekî parve kiriye tenê ji ber temenê wî kesî bê jêbirin.
+
+Parvekirina tiştekî li ber raya giştî destûra têkiliya rasterast nade. Hemû şertên çalakiyên ku zarok tê de ne, hem ji bo têkiliya serhêl bi zarokekî re, heta di nîqaşeke giştî de jî, hem jî ji bo çalakiyên organîzekirî wek pêşkêşkirina rêberî û şîretê û bernameyên danûstandina ciwanan derbasdar in. Heke tedbîrên parastinê yên pêwîst tune bin an di derbarê wan de guman hebe, wê têkiliyê sînordar bikin an ji bo demekê rawestînin. Pêwîst e ku kesên mezin sînorên guncaw biparêzin. Zarok qet ne berpirsiyar in ku pêşî li mêtinkariya li ser xwe bigirin.
 
 Di qonaxa plansaziyê ya her çalakiya ku zarok tê de ne, di nav de têkiliya serhêl bi zarokan re an xebata bi agahiyên wan ên kesane, pêwîst e ku organîzator xetereyan binirxînin û tedbîrên parastinê yên guncaw saz bikin. Berî destpêka çalakiyê, pêwîst e ku xetere hatibin nirxandin, tedbîrên parastinê û çavdêriya guncaw di kar de bin, li cihên ku pêwîst be hem razîbûn hem jî pejirandina ku zarok bi xwe bi dilê xwe dide hatibin wergirtin, kesê berpirsiyar ê parastinê hatibe diyarkirin û rêyeke ewle ya ragihandina fikaran hebe. Li cihên ku ev rêkar nikaribin bên peydakirin, nabe ku çalakî bê meşandin.
 

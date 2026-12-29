@@ -8,7 +8,7 @@
 
 [やさしい英語版](README.simple.md)
 
-[ビジョン](VISION.ja.md) · [行動規範](CODE_OF_CONDUCT.ja.md) · [AI利用方針](AI_USE_POLICY.ja.md) · [運営の仕組み](GOVERNANCE.ja.md) · [参加の方法](CONTRIBUTING.ja.md) · [子どもを危害から守るために](CHILD_SAFEGUARDING.ja.md) · [セキュリティ](SECURITY.ja.md)
+[ビジョン](VISION.ja.md) · [行動規範](CODE_OF_CONDUCT.ja.md) · [AI利用方針](AI_USE_POLICY.ja.md) · [運営の仕組み](GOVERNANCE.ja.md) · [参加の方法](CONTRIBUTING.ja.md) · [子どもを危害から守るために](CHILD_SAFEGUARDING.ja.md) · [セキュリティ](SECURITY.ja.md) · [コミュニティでの議論に関するガイドライン](COMMUNITY_DISCUSSIONS.md) · [安全に関するお知らせ](IAH-WELCOME-AND-SAFETY.md)
 
 **人の命をつなぐものをつくろう。平和を機能させよう。**
 
@@ -61,6 +61,8 @@ IA Humanitaire（IAH）は、始まったばかりの人道的な取り組みで
 ## 現在の状況
 
 IAHはまだ初期段階にあります。ここに示した設立の基本理念はAIの支援を受けてまとめたもので、今も広く意見を求めています。
+
+**GitHub Discussionsはまだ開設されていません。** IAHは、「コミュニティでの議論に関するガイドライン」と「安全に関するお知らせ」の両草案を、コミュニティでの検討に向けて承認しました。
 
 アイデアや質問、批判を歓迎します。慎重な取り扱いが必要な情報を含まないアイデアを持ち寄り、話し合う場を準備しています。準備ができ次第、ここでお知らせします。
 
