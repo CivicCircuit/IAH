@@ -2,9 +2,9 @@
 
 [Simple English](README.simple.md)
 
-[Français](README.fr.md) · [简体中文](README.zh-Hans.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [دری](README.prs.md) · [پښتو](README.ps.md) · [မြန်မာဘာသာ](README.my.md) · [Українська](README.uk.md) · [Soomaali](README.so.md) · [Русский](README.ru.md)
+[Français](README.fr.md) · [简体中文](README.zh-Hans.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [دری](README.prs.md) · [پښتو](README.ps.md) · [မြန်မာဘာသာ](README.my.md) · [Українська](README.uk.md) · [Soomaali](README.so.md) · [Русский](README.ru.md) · [עברית](README.he.md) · [فارسی (ایران)](README.fa.md) · [Kurdî (Kurmancî)](README.kmr.md) · [کوردی (سۆرانی)](README.ckb.md) · [ትግርኛ](README.ti.md) · [日本語](README.ja.md)
 
-**Translation status:** AI-assisted public drafts (Wave 1 r4 and Wave 2 r1). Native-speaker and relevant specialist review is pending. The standard English text is authoritative. The translations are not approved for operational humanitarian use.
+**Translation status:** AI-assisted public drafts (Wave 1 r4, Wave 2 r1 and Wave 3 r1). Native-speaker and relevant specialist review is pending. The standard English text is authoritative. The translations are not approved for operational humanitarian use.
 
 [Vision](VISION.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [AI Use Policy](AI_USE_POLICY.md) · [Governance](GOVERNANCE.md) · [Contributing](CONTRIBUTING.md) · [Child Safeguarding](CHILD_SAFEGUARDING.md) · [Security](SECURITY.md)
 
