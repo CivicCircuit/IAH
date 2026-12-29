@@ -2,11 +2,11 @@
 
 [English](README.md)
 
-[Français](README.fr.md) · [简体中文](README.zh-Hans.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [دری](README.prs.md) · [پښتو](README.ps.md) · [မြန်မာဘာသာ](README.my.md) · [Українська](README.uk.md) · [Soomaali](README.so.md) · [Русский](README.ru.md) · [עברית](README.he.md) · [فارسی (ایران)](README.fa.md) · [Kurdî (Kurmancî)](README.kmr.md) · [کوردی (سۆرانی)](README.ckb.md) · [ትግርኛ](README.ti.md) · [日本語](README.ja.md)
+[Français](README.fr.md) · [简体中文](README.zh-Hans.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [دری](README.prs.md) · [پښتو](README.ps.md) · [မြန်မာဘာသာ](README.my.md) · [Українська](README.uk.md) · [Soomaali](README.so.md) · [Русский](README.ru.md) · [עברית](README.he.md) · [فارسی (ایران)](README.fa.md) · [Kurdî (Kurmancî)](README.kmr.md) · [کوردی (سۆرانی)](README.ckb.md) · [ትግርኛ](README.ti.md) · [日本語](README.ja.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [ภาษาไทย](README.th.md) · [ភាសាខ្មែរ](README.km.md) · [ພາສາລາວ](README.lo.md) · [Filipino](README.fil.md)
 
-**About the translations:** AI helped create these draft translations (Wave 1 r4, Wave 2 r1 and Wave 3 r1). Native speakers and specialists still need to check them. The standard English document is the main reference. Do not treat these translations as approved for humanitarian operations.
+**About the translations:** AI helped create these draft translations (Wave 1 r4, Wave 2 r1, Wave 3 r1 and Wave 4 r1). Native speakers and specialists still need to check them. The standard English document is the main reference. Do not treat these translations as approved for humanitarian operations.
 
-[Vision](VISION.simple.md) · [Code of Conduct](CODE_OF_CONDUCT.simple.md) · [AI Use Policy](AI_USE_POLICY.simple.md) · [Governance](GOVERNANCE.simple.md) · [Contributing](CONTRIBUTING.simple.md) · [Child Safeguarding](CHILD_SAFEGUARDING.simple.md) · [Security](SECURITY.simple.md)
+[Vision](VISION.simple.md) · [Code of Conduct](CODE_OF_CONDUCT.simple.md) · [AI Use Policy](AI_USE_POLICY.simple.md) · [Governance](GOVERNANCE.simple.md) · [Contributing](CONTRIBUTING.simple.md) · [Child Safeguarding](CHILD_SAFEGUARDING.simple.md) · [Security](SECURITY.simple.md) · [Community Discussion Guidelines](COMMUNITY_DISCUSSIONS.simple.md) · [Safety notice](IAH-WELCOME-AND-SAFETY.md)
 
 **Build what keeps people alive. Make peace work.**
 
@@ -67,6 +67,8 @@ Even when people use different names, they must take responsibility for their de
 ## Where we stand
 
 IAH is just beginning. AI helped prepare these ideas.
+
+**GitHub Discussions is not yet open.** IAH has approved the draft discussion guidelines and safety notice for community review.
 
 We welcome ideas, questions, and criticism. We are preparing a place for people to share ideas and talk without sharing private information. We will announce it here when it is ready.
 

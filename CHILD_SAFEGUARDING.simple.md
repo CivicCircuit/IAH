@@ -4,7 +4,7 @@
 
 **Intelligence Artificielle Humanitaire (IA Humanitaire)**  
 **Version:** 0.1  
-**Status:** Initial draft; arrangements for protecting children and reporting concerns are not yet in place
+**Status:** Draft approved for community review. Child safety experts still need to review this draft. Arrangements for protecting children and reporting concerns are not yet in place. GitHub Discussions is not yet open.
 
 ## 1. Purpose
 
@@ -44,6 +44,10 @@ Protecting children means more than preventing harmful physical contact. Childre
 Handle information about a child's possible or actual experience of being targeted for sexual purposes or abused with great care. Do not guess about a child's experiences, share private information without a good reason, or make public statements that could identify or further harm a child or survivor.
 
 ## 5. Prevention and safe participation
+
+Children and young people have knowledge, skills and ideas that can help build peace. They can read public information where access is allowed. They can share ideas in general discussions when they meet the platform’s age rules, the topic suits their age and the right protections are in place. Do not remove a safe idea just because of the writer’s age.
+
+A public post does not give anyone permission to contact a child directly. All the rules for activities with children also apply to online contact with a child, even in a public discussion. They apply to planned activities like mentoring and youth exchanges too. If protections are missing or unclear, limit or pause the exchange. Adults must keep proper boundaries. Children are never responsible for preventing their own exploitation.
 
 When planning any activity involving children, including online contact or work with children's personal information, organizers must check the risks and put suitable safety measures in place. Before the activity begins, the following must be in place:
 

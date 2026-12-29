@@ -2,11 +2,11 @@
 
 [Simple English](README.simple.md)
 
-[Français](README.fr.md) · [简体中文](README.zh-Hans.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [دری](README.prs.md) · [پښتو](README.ps.md) · [မြန်မာဘာသာ](README.my.md) · [Українська](README.uk.md) · [Soomaali](README.so.md) · [Русский](README.ru.md) · [עברית](README.he.md) · [فارسی (ایران)](README.fa.md) · [Kurdî (Kurmancî)](README.kmr.md) · [کوردی (سۆرانی)](README.ckb.md) · [ትግርኛ](README.ti.md) · [日本語](README.ja.md)
+[Français](README.fr.md) · [简体中文](README.zh-Hans.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [دری](README.prs.md) · [پښتو](README.ps.md) · [မြန်မာဘာသာ](README.my.md) · [Українська](README.uk.md) · [Soomaali](README.so.md) · [Русский](README.ru.md) · [עברית](README.he.md) · [فارسی (ایران)](README.fa.md) · [Kurdî (Kurmancî)](README.kmr.md) · [کوردی (سۆرانی)](README.ckb.md) · [ትግርኛ](README.ti.md) · [日本語](README.ja.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [ภาษาไทย](README.th.md) · [ភាសាខ្មែរ](README.km.md) · [ພາສາລາວ](README.lo.md) · [Filipino](README.fil.md)
 
-**Translation status:** AI-assisted public drafts (Wave 1 r4, Wave 2 r1 and Wave 3 r1). Native-speaker and relevant specialist review is pending. The standard English text is authoritative. The translations are not approved for operational humanitarian use.
+**Translation status:** AI-assisted public drafts (Wave 1 r4, Wave 2 r1, Wave 3 r1 and Wave 4 r1). Native-speaker and relevant specialist review is pending. The standard English text is authoritative. The translations are not approved for operational humanitarian use.
 
-[Vision](VISION.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [AI Use Policy](AI_USE_POLICY.md) · [Governance](GOVERNANCE.md) · [Contributing](CONTRIBUTING.md) · [Child Safeguarding](CHILD_SAFEGUARDING.md) · [Security](SECURITY.md)
+[Vision](VISION.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [AI Use Policy](AI_USE_POLICY.md) · [Governance](GOVERNANCE.md) · [Contributing](CONTRIBUTING.md) · [Child Safeguarding](CHILD_SAFEGUARDING.md) · [Security](SECURITY.md) · [Community Discussion Guidelines](COMMUNITY_DISCUSSIONS.md) · [Safety notice](IAH-WELCOME-AND-SAFETY.md)
 
 **Build what keeps people alive. Make peace work.**
 
@@ -59,6 +59,8 @@ No founder, contributor, donor, institution, or AI system should be beyond scrut
 ## Where we stand
 
 IAH is at an early stage of development. These founding ideas have been prepared with AI assistance and remain open to review.
+
+**GitHub Discussions is not yet open.** IAH has approved the draft Community Discussion Guidelines and safety notice for community review.
 
 Ideas, questions, and criticism are welcome. We are preparing a space for non-sensitive ideas and discussion, and will announce it here when it is ready.
 

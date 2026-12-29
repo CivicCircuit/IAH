@@ -4,7 +4,7 @@
 
 **Intelligence Artificielle Humanitaire (IA Humanitaire)**  
 **Version:** 0.1  
-**Status:** Initial draft; safeguarding and reporting arrangements not yet operational
+**Status:** Draft approved for community review. Professional safeguarding review is still required. Safeguarding and reporting arrangements are not yet operational. GitHub Discussions is not yet open.
 
 ## 1. Purpose
 
@@ -44,6 +44,10 @@ IA Humanitaire recognizes that protecting children means more than preventing ha
 Information about a child's possible or actual experience of sexual targeting or abuse must be handled sensitively. Do not speculate about a child's experiences, disclose private information unnecessarily, or make public statements that could identify or further harm a child or survivor.
 
 ## 5. Prevention and safe participation
+
+Children and young people bring knowledge, skills and ideas to peacebuilding. They may read public materials wherever access is permitted. Age-appropriate contributions to general public discussions are welcome when platform age requirements are met and the necessary safeguards are in place. A safe contribution must not be removed solely because of the author’s age.
+
+A public contribution does not authorize direct contact. All requirements for activities involving children apply to online contact with a child, even in a public discussion, and to organized activities such as mentoring and youth exchanges. If necessary safeguards are missing or uncertain, restrict or pause the affected interaction. Adults must maintain appropriate boundaries. Children are never responsible for preventing their own exploitation.
 
 At the planning stage of any activity involving children, including online contact with children or work involving their personal information, the organizers must assess risks and establish appropriate safeguards. Before the activity begins, the risks must have been assessed, appropriate safeguards and supervision must be in place, any required consent and assent must have been obtained, safeguarding responsibility must have been designated, and a safe reporting route must be available. Where these arrangements cannot be provided, the activity must not proceed.
 
