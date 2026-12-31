@@ -8,6 +8,8 @@
 
 **Editions on hold:** Rohingya, S’gaw Karen, Tibetan, Dinka, Nuer, Nigerian Fulfulde, Central Kanuri, Kirundi and Wolof. These editions remain part of the translation programme but are not yet ready for public circulation. Wave 10 has no published editions.
 
+[Translation recovery programme](translation-review/README.md) — learn about the nine withheld editions and our plans for human review. Review submissions are not being accepted yet.
+
 [Vision](VISION.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [AI Use Policy](AI_USE_POLICY.md) · [Governance](GOVERNANCE.md) · [Contributing](CONTRIBUTING.md) · [Child Safeguarding](CHILD_SAFEGUARDING.md) · [Security](SECURITY.md) · [Community Discussion Guidelines](COMMUNITY_DISCUSSIONS.md) · [Safety notice](IAH-WELCOME-AND-SAFETY.md)
 
 **Build what keeps people alive. Make peace work.**

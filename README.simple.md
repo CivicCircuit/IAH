@@ -8,6 +8,8 @@
 
 **Translations not yet ready:** Rohingya, S’gaw Karen, Tibetan, Dinka, Nuer, Nigerian Fulfulde, Central Kanuri, Kirundi and Wolof. We have not forgotten these languages. Their translations are not yet ready to share. No Wave 10 translations have been published.
 
+[Help us reach more languages](translation-review/README.simple.md) — learn which translations still need work and how we hope people can help in the future. Please do not send review materials yet.
+
 [Vision](VISION.simple.md) · [Code of Conduct](CODE_OF_CONDUCT.simple.md) · [AI Use Policy](AI_USE_POLICY.simple.md) · [Governance](GOVERNANCE.simple.md) · [Contributing](CONTRIBUTING.simple.md) · [Child Safeguarding](CHILD_SAFEGUARDING.simple.md) · [Security](SECURITY.simple.md) · [Community Discussion Guidelines](COMMUNITY_DISCUSSIONS.simple.md) · [Safety notice](IAH-WELCOME-AND-SAFETY.md)
 
 **Build what keeps people alive. Make peace work.**
