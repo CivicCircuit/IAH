@@ -12,7 +12,7 @@
 
 **Wave 18 publication:** 88 translated editions / 704 founding-document translations are public AI-assisted drafts for community review. Native speakers and specialists still need to check them. The standard English text is the main reference. These translations are not approved for humanitarian operations.
 
-**Translations not yet ready:** Rohingya, S’gaw Karen, Tibetan, Dinka, Nuer, Nigerian Fulfulde, Central Kanuri, Kirundi and Wolof. We have not forgotten these languages. Their translations are not yet ready to share. No Wave 10 translations have been published.
+**Translations not yet ready:** Rohingya, S’gaw Karen, Tibetan, Dinka, Nuer, Nigerian Fulfulde, Central Kanuri, Kirundi, Wolof, Yoruba, Igbo, isiZulu, isiXhosa, Shona, Chichewa, Mongolian (Cyrillic), Maithili, Sesotho and Setswana. We have not forgotten these 19 language editions. Their translations are not yet ready to share. No translations from Waves 10 or 16 have been published.
 
 [Help us reach more languages](translation-review/README.simple.md) — learn which translations still need work and how we hope people can help in the future. Please do not send review materials yet.
 
