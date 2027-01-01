@@ -23,8 +23,18 @@ We are explaining our plans here. We are not ready to receive reviews yet.
 | Nuer | Some words and parts of documents. |
 | Nigerian Fulfulde | Some words and parts of documents. |
 | Central Kanuri | Some words and parts of documents. |
+| Yoruba | Eight draft documents that need more checks. |
+| Igbo | Eight draft documents that need more checks. |
+| isiZulu | Eight draft documents that need more checks. |
+| isiXhosa | Eight draft documents that need more checks. |
+| Shona | Eight draft documents that need more checks. |
+| Chichewa | Eight draft documents that need more checks. |
+| Mongolian (Cyrillic) | Eight draft documents that need more checks. |
+| Maithili | Eight draft documents that need more checks. |
+| Sesotho | Eight draft documents that need more checks. |
+| Setswana | Eight draft documents that need more checks. |
 
-**All nine languages are on hold.** This means the translations are not ready to share with the public. We have kept the work so that we can improve it later.
+**All 19 language editions are on hold.** This means the translations are not ready to share with the public. We have kept the work so that we can improve it later. We have eight complete private drafts for each of 13 editions and some words and parts of documents for the other six.
 
 We have not forgotten these languages. AI has limits. The people who speak these languages deserve the same care as everyone else.
 

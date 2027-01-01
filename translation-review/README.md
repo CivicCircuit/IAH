@@ -23,14 +23,24 @@ This page describes work in progress. It is not an open call to submit materials
 | Nuer | HOLD — terminology and partial passages only. |
 | Nigerian Fulfulde | HOLD — terminology and partial passages only. |
 | Central Kanuri | HOLD — terminology and partial passages only. |
+| Yoruba | HOLD — eight complete private drafts require further review. |
+| Igbo | HOLD — eight complete private drafts require further review. |
+| isiZulu | HOLD — eight complete private drafts require further review. |
+| isiXhosa | HOLD — eight complete private drafts require further review. |
+| Shona | HOLD — eight complete private drafts require further review. |
+| Chichewa | HOLD — eight complete private drafts require further review. |
+| Mongolian (Cyrillic) | HOLD — eight complete private drafts require further review. |
+| Maithili | HOLD — eight complete private drafts require further review. |
+| Sesotho | HOLD — eight complete private drafts require further review. |
+| Setswana | HOLD — eight complete private drafts require further review. |
 
-All nine editions remain part of the programme. Their status reflects the limits of our current translation and verification capabilities, not the value of any language or its speakers.
+All 19 editions remain part of the programme. Their status reflects the limits of our current translation and verification capabilities, not the value of any language or its speakers. Thirteen editions have eight complete private drafts each; six have only terminology and partial passages.
 
-None of these nine editions is approved for public circulation. Unverified translations, working notes and language review packs are being kept private so that uncertain policy wording is not mistaken for an authoritative document.
+None of these 19 editions is approved for public circulation. Unverified translations, working notes and language review packs are being kept private so that uncertain policy wording is not mistaken for an authoritative document.
 
 ## Why further review matters
 
-A single phrase can change who must act, whether an activity is prohibited, whether a child's own agreement is freely given or whether required protections are in place. AI-assisted translation and technical alignment checks cannot establish that complex policy wording is linguistically correct.
+A single phrase can change who must act, whether an activity is prohibited, whether a child's own agreement is freely given or whether required protections are in place. AI-assisted translation and technical alignment checks cannot establish that complex policy wording is linguistically correct. Separate AI reviews of the ten newer held editions identified significant unresolved terminology and policy wording. Human review remains pending.
 
 We particularly need help with safeguarding, consent and child assent, exploitation, disability inclusion, humanitarian impartiality, privacy, security, accountability and conditional obligations.
 
