@@ -33,14 +33,35 @@ This page describes work in progress. It is not an open call to submit materials
 | Maithili | HOLD — eight complete private drafts require further review. |
 | Sesotho | HOLD — eight complete private drafts require further review. |
 | Setswana | HOLD — eight complete private drafts require further review. |
+| Turkmen | HOLD — eight complete private drafts require further review. |
+| Tatar | HOLD — eight complete private drafts require further review. |
+| Chechen | HOLD — feasibility assessment and partial translation trials only. |
+| Western Balochi (Arabic script) | HOLD — feasibility assessment and partial translation trials only. |
+| Ilocano | HOLD — eight complete private drafts require further review. |
+| Javanese | HOLD — eight complete private drafts require further review. |
+| Sundanese | HOLD — eight complete private drafts require further review. |
+| Minangkabau | HOLD — eight complete private drafts require further review. |
+| Acehnese | HOLD — eight complete private drafts require further review. |
+| Bhojpuri | HOLD — eight complete private drafts require further review. |
+| Dogri | HOLD — eight complete private drafts require further review. |
+| Kashmiri (Arabic script) | HOLD — feasibility assessment and partial translation trials only. |
+| Manipuri (Meetei Mayek) | HOLD — feasibility assessment and partial translation trials only. |
+| Santali (Ol Chiki) | HOLD — feasibility assessment and partial translation trials only. |
+| Boro | HOLD — feasibility assessment and partial translation trials only. |
+| Malagasy | HOLD — eight complete private drafts require further review. |
+| Luganda | HOLD — eight complete private drafts require further review. |
+| Twi | HOLD — eight complete private drafts require further review. |
+| Ewe | HOLD — feasibility assessment and partial translation trials only. |
 
-All 19 editions remain part of the programme. Their status reflects the limits of our current translation and verification capabilities, not the value of any language or its speakers. Thirteen editions have eight complete private drafts each; six have only terminology and partial passages.
+All 38 editions remain part of the programme. Their status reflects the limits of our current translation and verification capabilities, not the value of any language or its speakers. Twenty-five editions have eight complete private drafts each; thirteen have terminology, partial passages or translation feasibility material only.
 
-None of these 19 editions is approved for public circulation. Unverified translations, working notes and language review packs are being kept private so that uncertain policy wording is not mistaken for an authoritative document.
+None of these 38 editions is approved for public circulation. Unverified translations, working notes and language review packs are being kept private so that uncertain policy wording is not mistaken for an authoritative document.
+
+Older translated README pages may reflect earlier source snapshots. Current translation edition status is maintained in the [standard English index](../README.md), the [Simple English index](../README.simple.md) and this recovery overview.
 
 ## Why further review matters
 
-A single phrase can change who must act, whether an activity is prohibited, whether a child's own agreement is freely given or whether required protections are in place. AI-assisted translation and technical alignment checks cannot establish that complex policy wording is linguistically correct. Separate AI reviews of the ten newer held editions identified significant unresolved terminology and policy wording. Human review remains pending.
+A single phrase can change who must act, whether an activity is prohibited, whether a child's own agreement is freely given or whether required protections are in place. AI-assisted translation and technical alignment checks cannot establish that complex policy wording is linguistically correct. Independent AI assessments in Waves 16–22 identified significant unresolved terminology and policy wording. Some editions could not be drafted reliably beyond feasibility trials. Human review remains pending.
 
 We particularly need help with safeguarding, consent and child assent, exploitation, disability inclusion, humanitarian impartiality, privacy, security, accountability and conditional obligations.
 

@@ -33,8 +33,29 @@ We are explaining our plans here. We are not ready to receive reviews yet.
 | Maithili | Eight draft documents that need more checks. |
 | Sesotho | Eight draft documents that need more checks. |
 | Setswana | Eight draft documents that need more checks. |
+| Turkmen | Eight draft documents that need more checks. |
+| Tatar | Eight draft documents that need more checks. |
+| Chechen | Early checks and some trial translations only. |
+| Western Balochi (Arabic script) | Early checks and some trial translations only. |
+| Ilocano | Eight draft documents that need more checks. |
+| Javanese | Eight draft documents that need more checks. |
+| Sundanese | Eight draft documents that need more checks. |
+| Minangkabau | Eight draft documents that need more checks. |
+| Acehnese | Eight draft documents that need more checks. |
+| Bhojpuri | Eight draft documents that need more checks. |
+| Dogri | Eight draft documents that need more checks. |
+| Kashmiri (Arabic script) | Early checks and some trial translations only. |
+| Manipuri (Meetei Mayek) | Early checks and some trial translations only. |
+| Santali (Ol Chiki) | Early checks and some trial translations only. |
+| Boro | Early checks and some trial translations only. |
+| Malagasy | Eight draft documents that need more checks. |
+| Luganda | Eight draft documents that need more checks. |
+| Twi | Eight draft documents that need more checks. |
+| Ewe | Early checks and some trial translations only. |
 
-**All 19 language editions are on hold.** This means the translations are not ready to share with the public. We have kept the work so that we can improve it later. We have eight complete private drafts for each of 13 editions and some words and parts of documents for the other six.
+**All 38 language editions are on hold.** This means the translations are not ready to share with the public. We have kept the work so that we can improve it later. We have eight complete private draft documents for each of 25 editions. For the other 13 editions, we have only some words, parts of documents or early checks of whether AI can translate them reliably.
+
+Older translated README pages may describe earlier versions of the project. Find the current translation status in the [English index](../README.md), the [Simple English index](../README.simple.md) and this page.
 
 We have not forgotten these languages. AI has limits. The people who speak these languages deserve the same care as everyone else.
 
